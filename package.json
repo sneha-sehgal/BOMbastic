@@ -1,0 +1,11 @@
+{
+  "name": "bom-extractor",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"node scripts/run_backend.mjs\" \"npm --prefix frontend run dev\"",
+    "test:backend": "cd backend && pytest"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
